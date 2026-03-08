@@ -15,7 +15,7 @@ export const SubmitButton = () => {
 
   const handleSubmit = async () => {
     try {
-      const response = await fetch(`${process.env.BACKEND_URL}/pipelines/parse`, {
+      const response = await fetch("https://ai-automation-pipeline-server.onrender.com/pipelines/parse", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
